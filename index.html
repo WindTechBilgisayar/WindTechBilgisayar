@@ -1,0 +1,1821 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Wind Tech Bilgisayar - Gaming bilgisayar sistemleri ve özel bilgisayar çözümleri.">
+
+<title>Wind Tech Bilgisayar | Gaming Sistemler</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#080808;
+    color:#fff;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.gold{
+    color:#f5c542;
+}
+
+
+/* =========================
+   TOP BAR
+========================= */
+
+.topbar{
+    background:#050505;
+    border-bottom:1px solid #222;
+    padding:8px 0;
+    font-size:13px;
+    color:#999;
+}
+
+.topbar-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.topbar-links{
+    display:flex;
+    gap:20px;
+}
+
+.topbar a{
+    color:#f5c542;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(5,5,5,.97);
+    border-bottom:1px solid #292929;
+}
+
+.navbar{
+    min-height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-box{
+    width:48px;
+    height:48px;
+    border:2px solid #f5c542;
+    border-radius:10px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#f5c542;
+    font-weight:bold;
+    font-size:17px;
+}
+
+.logo-text h1{
+    font-size:20px;
+}
+
+.logo-text span{
+    color:#f5c542;
+}
+
+.logo-text small{
+    display:block;
+    color:#777;
+    font-size:9px;
+    letter-spacing:3px;
+}
+
+
+/* =========================
+   MENU
+========================= */
+
+.menu{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+.menu a{
+    color:#ddd;
+    font-size:14px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#f5c542;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:650px;
+
+    display:flex;
+    align-items:center;
+
+    background:
+    radial-gradient(
+        circle at 80% 40%,
+        rgba(245,197,66,.16),
+        transparent 35%
+    ),
+    linear-gradient(
+        135deg,
+        #080808,
+        #111
+    );
+}
+
+.hero-content{
+    max-width:750px;
+}
+
+.hero-label{
+    color:#f5c542;
+    font-size:14px;
+    letter-spacing:4px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.hero h2{
+    font-size:64px;
+    line-height:1.05;
+    margin-bottom:25px;
+}
+
+.hero h2 span{
+    color:#f5c542;
+}
+
+.hero p{
+    color:#999;
+    font-size:18px;
+    max-width:650px;
+    margin-bottom:35px;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:14px 25px;
+    border-radius:6px;
+    font-weight:bold;
+    display:inline-block;
+    transition:.3s;
+}
+
+.btn-gold{
+    background:#f5c542;
+    color:#080808;
+}
+
+.btn-gold:hover{
+    background:#fff;
+}
+
+.btn-outline{
+    border:1px solid #f5c542;
+    color:#f5c542;
+}
+
+.btn-outline:hover{
+    background:#f5c542;
+    color:#080808;
+}
+
+
+/* =========================
+   TRUST
+========================= */
+
+.trust{
+    background:#0d0d0d;
+    border-top:1px solid #222;
+    border-bottom:1px solid #222;
+    padding:35px 0;
+}
+
+.trust-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.trust-item{
+    text-align:center;
+}
+
+.trust-item .icon{
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+.trust-item h3{
+    color:#f5c542;
+    font-size:16px;
+}
+
+.trust-item p{
+    color:#777;
+    font-size:13px;
+}
+
+
+/* =========================
+   SECTION
+========================= */
+
+.section{
+    padding:90px 0;
+    scroll-margin-top:90px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:38px;
+    color:#f5c542;
+    margin-bottom:10px;
+}
+
+.section-title p{
+    color:#888;
+}
+
+
+/* =========================
+   SYSTEMS
+========================= */
+
+#sistemler{
+    background:#0b0b0b;
+}
+
+.system-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.system-card{
+    background:#111;
+    border:1px solid #292929;
+    border-radius:12px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.system-card:hover{
+    transform:translateY(-7px);
+    border-color:#f5c542;
+    box-shadow:0 10px 30px rgba(245,197,66,.08);
+}
+
+.system-image{
+    height:220px;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(245,197,66,.13),
+        transparent 55%
+    ),
+    #151515;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:90px;
+
+    border-bottom:1px solid #292929;
+}
+
+.system-info{
+    padding:25px;
+}
+
+.system-tag{
+    color:#f5c542;
+    font-size:11px;
+    letter-spacing:2px;
+    font-weight:bold;
+}
+
+.system-info h3{
+    font-size:23px;
+    margin:8px 0 12px;
+}
+
+.system-info p{
+    color:#888;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.specs{
+    list-style:none;
+    margin-bottom:20px;
+}
+
+.specs li{
+    padding:7px 0;
+    border-bottom:1px solid #222;
+    color:#ccc;
+    font-size:14px;
+}
+
+.specs li::before{
+    content:"✓";
+    color:#f5c542;
+    margin-right:9px;
+}
+
+.system-price{
+    font-size:25px;
+    color:#f5c542;
+    font-weight:bold;
+    margin-bottom:18px;
+}
+
+.system-buttons{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.system-buttons .btn{
+    padding:11px 15px;
+    font-size:13px;
+}
+
+
+/* =========================
+   ÖZEL SİSTEM
+========================= */
+
+.custom-system{
+    background:linear-gradient(135deg,#111,#080808);
+}
+
+.custom-box{
+    border:1px solid #333;
+    border-radius:15px;
+    padding:55px;
+    text-align:center;
+}
+
+.custom-box h2{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.custom-box h2 span{
+    color:#f5c542;
+}
+
+.custom-box p{
+    color:#888;
+    max-width:650px;
+    margin:0 auto 30px;
+}
+
+
+/* =========================
+   DESTEK
+========================= */
+
+#destek{
+    background:#0d0d0d;
+}
+
+.support-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.support-card{
+    background:#111;
+    border:1px solid #292929;
+    padding:30px;
+    border-radius:10px;
+}
+
+.support-icon{
+    font-size:35px;
+}
+
+.support-card h3{
+    color:#f5c542;
+    margin:15px 0 10px;
+}
+
+.support-card p{
+    color:#888;
+    font-size:14px;
+}
+
+
+/* =========================
+   HAKKIMIZDA
+========================= */
+
+.about{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+}
+
+.about p{
+    color:#999;
+    margin-bottom:18px;
+}
+
+
+/* =========================
+   İLETİŞİM
+========================= */
+
+#iletisim{
+    background:#0d0d0d;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.contact-card{
+    background:#111;
+    border:1px solid #292929;
+    border-radius:10px;
+    padding:30px 20px;
+    text-align:center;
+}
+
+.contact-icon{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.contact-card h3{
+    color:#f5c542;
+    margin-bottom:10px;
+}
+
+.contact-card p{
+    color:#888;
+    font-size:14px;
+    margin-bottom:18px;
+    word-break:break-word;
+}
+
+.address{
+    margin-top:25px;
+    background:#111;
+    border:1px solid #292929;
+    border-radius:10px;
+    padding:30px;
+    text-align:center;
+}
+
+.address h3{
+    color:#f5c542;
+    margin-bottom:10px;
+}
+
+.address p{
+    color:#999;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#050505;
+    border-top:1px solid #292929;
+    padding:55px 0 25px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:40px;
+    margin-bottom:40px;
+}
+
+.footer-brand h2{
+    margin-bottom:10px;
+}
+
+.footer-brand span{
+    color:#f5c542;
+}
+
+.footer-brand p{
+    color:#666;
+    max-width:400px;
+}
+
+footer h3{
+    color:#f5c542;
+    margin-bottom:15px;
+}
+
+footer ul{
+    list-style:none;
+}
+
+footer li{
+    margin-bottom:8px;
+}
+
+footer li a{
+    color:#777;
+}
+
+footer li a:hover{
+    color:#f5c542;
+}
+
+.copyright{
+    border-top:1px solid #222;
+    padding-top:20px;
+    text-align:center;
+    color:#555;
+    font-size:13px;
+}
+
+
+/* =========================
+   WHATSAPP
+========================= */
+
+.whatsapp{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+
+    width:60px;
+    height:60px;
+
+    border-radius:50%;
+
+    background:#25D366;
+    color:white;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:28px;
+
+    z-index:2000;
+
+    box-shadow:0 5px 25px rgba(0,0,0,.5);
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:900px){
+
+    .menu{
+        gap:12px;
+    }
+
+    .menu a{
+        font-size:12px;
+    }
+
+    .hero h2{
+        font-size:48px;
+    }
+
+    .trust-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .system-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .support-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .contact-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+
+/* =========================
+   MOBİL
+========================= */
+
+@media(max-width:600px){
+
+    .topbar-content{
+        flex-direction:column;
+        gap:5px;
+    }
+
+    .topbar-links{
+        gap:10px;
+    }
+
+    .navbar{
+        flex-direction:column;
+        padding:15px 0;
+        gap:15px;
+    }
+
+    .menu{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .hero{
+        min-height:550px;
+        text-align:center;
+    }
+
+    .hero h2{
+        font-size:38px;
+    }
+
+    .hero p{
+        font-size:15px;
+    }
+
+    .buttons{
+        justify-content:center;
+    }
+
+    .section{
+        padding:65px 0;
+    }
+
+    .section-title h2{
+        font-size:30px;
+    }
+
+    .trust-grid,
+    .system-grid,
+    .support-grid,
+    .contact-grid,
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .custom-box{
+        padding:35px 20px;
+    }
+
+    .custom-box h2{
+        font-size:30px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     ÜST BAR
+========================= -->
+
+<div class="topbar">
+
+    <div class="container topbar-content">
+
+        <div>
+            🖥️ Wind Tech Bilgisayar
+        </div>
+
+        <div class="topbar-links">
+
+            <a href="tel:+905330422845">
+                📞 0533 042 28 45
+            </a>
+
+            <a
+                href="https://wa.me/905330422845"
+                target="_blank"
+            >
+                💬 WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+<div class="container navbar">
+
+    <a href="#anasayfa" class="logo">
+
+        <div class="logo-box">
+            WT
+        </div>
+
+        <div class="logo-text">
+
+            <h1>
+                WIND TECH
+                <span>BİLGİSAYAR</span>
+            </h1>
+
+            <small>
+                GAMING SYSTEMS
+            </small>
+
+        </div>
+
+    </a>
+
+
+    <nav>
+
+        <ul class="menu">
+
+            <li>
+                <a href="#anasayfa">
+                    Ana Sayfa
+                </a>
+            </li>
+
+            <li>
+                <a href="#sistemler">
+                    Sistemler
+                </a>
+            </li>
+
+            <li>
+                <a href="#ozel-sistem">
+                    Özel Sistem
+                </a>
+            </li>
+
+            <li>
+                <a href="#destek">
+                    Destek
+                </a>
+            </li>
+
+            <li>
+                <a href="#hakkimizda">
+                    Hakkımızda
+                </a>
+            </li>
+
+            <li>
+                <a href="#iletisim">
+                    İletişim
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section id="anasayfa" class="hero">
+
+<div class="container">
+
+    <div class="hero-content">
+
+        <div class="hero-label">
+            WIND TECH BİLGİSAYAR
+        </div>
+
+        <h2>
+            Oyunun
+            <span>Gücünü</span>
+            Keşfet.
+        </h2>
+
+        <p>
+            Yüksek performanslı gaming sistemler,
+            güçlü donanımlar ve ihtiyacınıza özel
+            bilgisayar çözümleri.
+        </p>
+
+        <div class="buttons">
+
+            <a
+                href="#sistemler"
+                class="btn btn-gold"
+            >
+                Sistemleri İncele
+            </a>
+
+            <a
+                href="#iletisim"
+                class="btn btn-outline"
+            >
+                Bize Ulaşın
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     GÜVEN
+========================= -->
+
+<section class="trust">
+
+<div class="container trust-grid">
+
+
+    <div class="trust-item">
+
+        <div class="icon">
+            🛡️
+        </div>
+
+        <h3>
+            Güvenilir
+        </h3>
+
+        <p>
+            Güvenli alışveriş
+        </p>
+
+    </div>
+
+
+    <div class="trust-item">
+
+        <div class="icon">
+            ⚡
+        </div>
+
+        <h3>
+            Performans
+        </h3>
+
+        <p>
+            Güçlü sistemler
+        </p>
+
+    </div>
+
+
+    <div class="trust-item">
+
+        <div class="icon">
+            🔧
+        </div>
+
+        <h3>
+            Teknik Destek
+        </h3>
+
+        <p>
+            Satış sonrası destek
+        </p>
+
+    </div>
+
+
+    <div class="trust-item">
+
+        <div class="icon">
+            💬
+        </div>
+
+        <h3>
+            WhatsApp
+        </h3>
+
+        <p>
+            Hızlı iletişim
+        </p>
+
+    </div>
+
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     SİSTEMLER
+========================= -->
+
+<section id="sistemler" class="section">
+
+<div class="container">
+
+<div class="section-title">
+
+    <h2>
+        Gaming Sistemler
+    </h2>
+
+    <p>
+        Wind Tech Bilgisayar güvencesiyle
+        güçlü ve test edilmiş sistemler.
+    </p>
+
+</div>
+
+
+<div class="system-grid">
+
+
+<!-- =================================
+     SİSTEM 1
+================================= -->
+
+<div class="system-card">
+
+    <div class="system-image">
+        🖥️
+    </div>
+
+    <div class="system-info">
+
+        <div class="system-tag">
+            WIND PERFORMANCE
+        </div>
+
+        <h3>
+            WIND PERFORMANCE I9
+        </h3>
+
+        <p>
+            Yüksek performans isteyen oyuncular
+            için güçlü DDR5 sistem.
+        </p>
+
+
+        <ul class="specs">
+
+            <li>
+                Intel Core i9-12900KF
+            </li>
+
+            <li>
+                16 Çekirdek / 24 İzlek
+            </li>
+
+            <li>
+                AMD Radeon RX 9060 XT 16GB GDDR6
+            </li>
+
+            <li>
+                ASUS B760 DDR5 Anakart
+            </li>
+
+            <li>
+                16GB DDR5 6000MHz RAM
+            </li>
+
+            <li>
+                1TB M.2 NVMe SSD
+            </li>
+
+            <li>
+                360mm Sıvı Soğutma
+            </li>
+
+            <li>
+                650W High Power / 80+ PSU
+            </li>
+
+        </ul>
+
+
+        <div class="system-price">
+            56.000 TL
+        </div>
+
+
+        <div class="system-buttons">
+
+            <a
+                href="https://wa.me/905330422845?text=Merhaba%2C%20WIND%20PERFORMANCE%20I9%20sistemi%20hakkında%20bilgi%20almak%20istiyorum."
+                target="_blank"
+                class="btn btn-gold"
+            >
+                💬 WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =================================
+     SİSTEM 2
+================================= -->
+
+<div class="system-card">
+
+    <div class="system-image">
+        🖥️
+    </div>
+
+    <div class="system-info">
+
+        <div class="system-tag">
+            WIND GAMING
+        </div>
+
+        <h3>
+            WIND GAMING R5
+        </h3>
+
+        <p>
+            Fiyat / performans odaklı,
+            güçlü gaming sistemi.
+        </p>
+
+
+        <ul class="specs">
+
+            <li>
+                AMD Ryzen 5 5600
+            </li>
+
+            <li>
+                NVIDIA GeForce RTX 4060
+            </li>
+
+            <li>
+                512GB M.2 NVMe SSD
+            </li>
+
+            <li>
+                A520 Chipset Anakart
+            </li>
+
+            <li>
+                650W Güç Kaynağı
+            </li>
+
+            <li>
+                Çift Fanlı Kule Tipi Soğutucu
+            </li>
+
+        </ul>
+
+
+        <div class="system-price">
+            36.000 TL
+        </div>
+
+
+        <div class="system-buttons">
+
+            <a
+                href="https://wa.me/905330422845?text=Merhaba%2C%20WIND%20GAMING%20R5%20sistemi%20hakkında%20bilgi%20almak%20istiyorum."
+                target="_blank"
+                class="btn btn-gold"
+            >
+                💬 WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =================================
+     SİSTEM 3
+================================= -->
+
+<div class="system-card">
+
+    <div class="system-image">
+        🖥️
+    </div>
+
+    <div class="system-info">
+
+        <div class="system-tag">
+            WIND X3D PRO
+        </div>
+
+        <h3>
+            WIND X3D 7800
+        </h3>
+
+        <p>
+            Ryzen 7 7800X3D ile yüksek
+            oyun performansı sunan sistem.
+        </p>
+
+
+        <ul class="specs">
+
+            <li>
+                AMD Ryzen 7 7800X3D
+            </li>
+
+            <li>
+                ASUS RTX 4070 12GB
+            </li>
+
+            <li>
+                Corsair 16GB DDR5 6000MHz
+            </li>
+
+            <li>
+                MSI PRO B850M-G Anakart
+            </li>
+
+            <li>
+                WD Gen4 1TB M.2 NVMe SSD
+            </li>
+
+            <li>
+                360mm Sıvı Soğutma
+            </li>
+
+            <li>
+                850W Power Supply
+            </li>
+
+            <li>
+                Ekran kartı hariç parçalar sıfır
+            </li>
+
+            <li>
+                Tüm testleri yapılmıştır
+            </li>
+
+        </ul>
+
+
+        <div class="system-price">
+            62.000 TL
+        </div>
+
+
+        <div class="system-buttons">
+
+            <a
+                href="https://wa.me/905330422845?text=Merhaba%2C%20WIND%20X3D%207800%20sistemi%20hakkında%20bilgi%20almak%20istiyorum."
+                target="_blank"
+                class="btn btn-gold"
+            >
+                💬 WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     ÖZEL SİSTEM
+========================= -->
+
+<section
+    id="ozel-sistem"
+    class="section custom-system"
+>
+
+<div class="container">
+
+<div class="custom-box">
+
+    <h2>
+        Kendi
+        <span>Sistemini</span>
+        Oluştur
+    </h2>
+
+    <p>
+        Hazır sistemlerden farklı bir bilgisayar mı
+        istiyorsun? Bütçeni ve kullanım amacını bize
+        bildir, sana uygun sistemi birlikte oluşturalım.
+    </p>
+
+    <a
+        href="https://wa.me/905330422845?text=Merhaba%2C%20kendime%20özel%20bir%20bilgisayar%20sistemi%20toplatmak%20istiyorum."
+        target="_blank"
+        class="btn btn-gold"
+    >
+        💬 Özel Sistem İçin WhatsApp
+    </a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     DESTEK
+========================= -->
+
+<section id="destek" class="section">
+
+<div class="container">
+
+<div class="section-title">
+
+    <h2>
+        Teknik Destek
+    </h2>
+
+    <p>
+        Satış öncesi ve satış sonrası yanınızdayız.
+    </p>
+
+</div>
+
+
+<div class="support-grid">
+
+
+<div class="support-card">
+
+    <div class="support-icon">
+        🔧
+    </div>
+
+    <h3>
+        Sistem Kurulumu
+    </h3>
+
+    <p>
+        Satın aldığınız sistemin kurulumu,
+        testleri ve temel ayarları.
+    </p>
+
+</div>
+
+
+<div class="support-card">
+
+    <div class="support-icon">
+        💻
+    </div>
+
+    <h3>
+        Windows Kurulumu
+    </h3>
+
+    <p>
+        İşletim sistemi ve gerekli sürücü
+        kurulum desteği.
+    </p>
+
+</div>
+
+
+<div class="support-card">
+
+    <div class="support-icon">
+        🛠️
+    </div>
+
+    <h3>
+        Arıza Tespiti
+    </h3>
+
+    <p>
+        Bilgisayarınızda oluşan donanım ve
+        yazılım problemlerinin tespiti.
+    </p>
+
+</div>
+
+
+</div>
+
+
+<div style="text-align:center;margin-top:40px;">
+
+<a
+    href="https://wa.me/905330422845?text=Merhaba%2C%20teknik%20destek%20almak%20istiyorum."
+    target="_blank"
+    class="btn btn-gold"
+>
+    🔧 Destek Al
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     HAKKIMIZDA
+========================= -->
+
+<section
+    id="hakkimizda"
+    class="section"
+>
+
+<div class="container">
+
+<div class="section-title">
+
+    <h2>
+        Hakkımızda
+    </h2>
+
+    <p>
+        Wind Tech Bilgisayar
+    </p>
+
+</div>
+
+
+<div class="about">
+
+<p>
+
+<strong class="gold">
+Wind Tech Bilgisayar
+</strong>
+yüksek performanslı bilgisayar sistemlerini
+müşterileriyle buluşturmayı hedefleyen
+teknoloji mağazasıdır.
+
+</p>
+
+
+<p>
+
+Gaming bilgisayarlar, hazır sistemler ve
+müşteriye özel bilgisayar çözümleri
+sunuyoruz.
+
+</p>
+
+
+<p>
+
+Amacımız müşterimizin bütçesine ve kullanım
+amacına en uygun sistemi oluşturmak ve
+güvenilir bir alışveriş deneyimi sunmaktır.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     İLETİŞİM
+========================= -->
+
+<section id="iletisim" class="section">
+
+<div class="container">
+
+<div class="section-title">
+
+    <h2>
+        İletişim
+    </h2>
+
+    <p>
+        Wind Tech Bilgisayar'a ulaşın.
+    </p>
+
+</div>
+
+
+<div class="contact-grid">
+
+
+<!-- TELEFON -->
+
+<div class="contact-card">
+
+    <div class="contact-icon">
+        📞
+    </div>
+
+    <h3>
+        Telefon
+    </h3>
+
+    <p>
+        0533 042 28 45
+    </p>
+
+    <a
+        href="tel:+905330422845"
+        class="btn btn-outline"
+    >
+        Hemen Ara
+    </a>
+
+</div>
+
+
+<!-- WHATSAPP -->
+
+<div class="contact-card">
+
+    <div class="contact-icon">
+        💬
+    </div>
+
+    <h3>
+        WhatsApp
+    </h3>
+
+    <p>
+        Sistemler hakkında hızlıca bilgi alın.
+    </p>
+
+    <a
+        href="https://wa.me/905330422845"
+        target="_blank"
+        class="btn btn-gold"
+    >
+        WhatsApp
+    </a>
+
+</div>
+
+
+<!-- EMAIL -->
+
+<div class="contact-card">
+
+    <div class="contact-icon">
+        📧
+    </div>
+
+    <h3>
+        E-Mail
+    </h3>
+
+    <p>
+        WindTechBilgisayar@hotmail.com
+    </p>
+
+    <a
+        href="mailto:WindTechBilgisayar@hotmail.com"
+        class="btn btn-outline"
+    >
+        E-Mail Gönder
+    </a>
+
+</div>
+
+
+<!-- INSTAGRAM -->
+
+<div class="contact-card">
+
+    <div class="contact-icon">
+        📸
+    </div>
+
+    <h3>
+        Instagram
+    </h3>
+
+    <p>
+        Bizi Instagram'dan takip edin.
+    </p>
+
+    <a
+        href="https://www.instagram.com/windtechbilgisayar/"
+        target="_blank"
+        class="btn btn-outline"
+    >
+        Instagram
+    </a>
+
+</div>
+
+
+</div>
+
+
+<!-- FACEBOOK -->
+
+<div style="text-align:center;margin-top:25px;">
+
+<a
+    href="https://www.facebook.com/meto.ozguven"
+    target="_blank"
+    class="btn btn-outline"
+>
+    Facebook Sayfamız
+</a>
+
+</div>
+
+
+<!-- ADRES -->
+
+<div class="address">
+
+<h3>
+    📍 Mağazamız
+</h3>
+
+<p>
+    <strong>
+        Wind Tech Bilgisayar
+    </strong>
+</p>
+
+<p>
+    Yeşilbağlar, 637. Sk. 50/C,
+    35380 Buca / İzmir
+</p>
+
+<br>
+
+<a
+    href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14bbdf371d42f987:0x96eb52fa28d6fd86?sa=X&ved=1t:8290&ictx=111&cshid=1787248926255487"
+    target="_blank"
+    class="btn btn-gold"
+>
+    📍 Google Maps'te Aç
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+<div class="container">
+
+<div class="footer-grid">
+
+
+<div class="footer-brand">
+
+<h2>
+    WIND TECH
+    <span>BİLGİSAYAR</span>
+</h2>
+
+<p>
+    Gaming bilgisayar sistemleri ve
+    özel bilgisayar çözümleri.
+</p>
+
+<br>
+
+<p>
+    📞 0533 042 28 45
+</p>
+
+<p>
+    📧 WindTechBilgisayar@hotmail.com
+</p>
+
+</div>
+
+
+<div>
+
+<h3>
+    Site
+</h3>
+
+<ul>
+
+<li>
+<a href="#anasayfa">
+    Ana Sayfa
+</a>
+</li>
+
+<li>
+<a href="#sistemler">
+    Sistemler
+</a>
+</li>
+
+<li>
+<a href="#ozel-sistem">
+    Özel Sistem
+</a>
+</li>
+
+<li>
+<a href="#destek">
+    Teknik Destek
+</a>
+</li>
+
+<li>
+<a href="#hakkimizda">
+    Hakkımızda
+</a>
+</li>
+
+<li>
+<a href="#iletisim">
+    İletişim
+</a>
+</li>
+
+</ul>
+
+</div>
+
+
+<div>
+
+<h3>
+    Sosyal Medya
+</h3>
+
+<ul>
+
+<li>
+<a
+    href="https://www.instagram.com/windtechbilgisayar/"
+    target="_blank"
+>
+    📸 Instagram
+</a>
+</li>
+
+<li>
+<a
+    href="https://www.facebook.com/meto.ozguven"
+    target="_blank"
+>
+    Facebook
+</a>
+</li>
+
+<li>
+<a
+    href="https://wa.me/905330422845"
+    target="_blank"
+>
+    💬 WhatsApp
+</a>
+</li>
+
+</ul>
+
+</div>
+
+
+</div>
+
+
+<div class="copyright">
+
+© 2026 Wind Tech Bilgisayar.
+Tüm hakları saklıdır.
+
+</div>
+
+</div>
+
+</footer>
+
+
+<!-- =========================
+     SABİT WHATSAPP
+========================= -->
+
+<a
+    href="https://wa.me/905330422845"
+    target="_blank"
+    class="whatsapp"
+    title="WhatsApp'tan Yaz"
+>
+    💬
+</a>
+
+
+</body>
+</html>
